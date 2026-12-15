@@ -1,0 +1,33 @@
+﻿# AWS credentials and configuration
+.aws/
+credentials
+config
+*.pem
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*secret*
+*credentials*
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
