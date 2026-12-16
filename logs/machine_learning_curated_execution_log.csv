@@ -1,0 +1,402 @@
+timestamp,message
+1797328815785,"INFO	2026-12-15T10:00:15,785	69946	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-3]	187	Finished task 13.0 in stage 4.0 (TID 97) in 1866 ms on 172.34.8.249 (executor 7) (24/36)
+"
+1797328815788,"INFO	2026-12-15T10:00:15,788	69949	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 24.0 in stage 5.0 (TID 144) (172.34.246.185,executor 5, partition 24, ANY, 10702 bytes) 
+"
+1797328815790,"INFO	2026-12-15T10:00:15,789	69950	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 25.0 in stage 5.0 (TID 145) (172.34.246.185,executor 5, partition 25, ANY, 10702 bytes) 
+"
+1797328815790,"INFO	2026-12-15T10:00:15,790	69951	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 26.0 in stage 5.0 (TID 146) (172.34.246.185,executor 5, partition 26, ANY, 10702 bytes) 
+"
+1797328815793,"INFO	2026-12-15T10:00:15,793	69954	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 27.0 in stage 5.0 (TID 147) (172.34.246.185,executor 5, partition 27, ANY, 10702 bytes) 
+"
+1797328815802,"INFO	2026-12-15T10:00:15,802	69963	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-2]	187	Finished task 4.0 in stage 5.0 (TID 124) in 204 ms on 172.39.156.131 (executor 4) (5/36)
+"
+1797328815804,"INFO	2026-12-15T10:00:15,803	69964	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 28.0 in stage 5.0 (TID 148) (172.39.156.131,executor 4, partition 28, ANY, 10702 bytes) 
+"
+1797328815812,"INFO	2026-12-15T10:00:15,812	69973	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-0]	187	Finished task 5.0 in stage 5.0 (TID 125) in 208 ms on 172.39.156.131 (executor 4) (6/36)
+"
+1797328815814,"INFO	2026-12-15T10:00:15,813	69974	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 29.0 in stage 5.0 (TID 149) (172.39.156.131,executor 4, partition 29, ANY, 10702 bytes) 
+"
+1797328815833,"INFO	2026-12-15T10:00:15,832	69993	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 30.0 in stage 5.0 (TID 150) (172.36.232.175,executor 8, partition 30, ANY, 10702 bytes) 
+"
+1797328815834,"INFO	2026-12-15T10:00:15,834	69995	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-1]	187	Finished task 9.0 in stage 4.0 (TID 93) in 1920 ms on 172.36.232.175 (executor 8) (25/36)
+"
+1797328815835,"INFO	2026-12-15T10:00:15,835	69996	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 31.0 in stage 5.0 (TID 151) (172.36.232.175,executor 8, partition 31, ANY, 10702 bytes) 
+"
+1797328815836,"INFO	2026-12-15T10:00:15,836	69997	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-3]	187	Finished task 17.0 in stage 4.0 (TID 101) in 1898 ms on 172.36.232.175 (executor 8) (26/36)
+"
+1797328815838,"INFO	2026-12-15T10:00:15,838	69999	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 32.0 in stage 5.0 (TID 152) (172.36.232.175,executor 8, partition 32, ANY, 10702 bytes) 
+"
+1797328815839,"INFO	2026-12-15T10:00:15,839	70000	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-2]	187	Finished task 25.0 in stage 4.0 (TID 109) in 1892 ms on 172.36.232.175 (executor 8) (27/36)
+"
+1797328815840,"INFO	2026-12-15T10:00:15,840	70001	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 33.0 in stage 5.0 (TID 153) (172.36.232.175,executor 8, partition 33, ANY, 10702 bytes) 
+"
+1797328815843,"INFO	2026-12-15T10:00:15,843	70004	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-0]	187	Finished task 1.0 in stage 4.0 (TID 85) in 1938 ms on 172.36.232.175 (executor 8) (28/36)
+"
+1797328815846,"INFO	2026-12-15T10:00:15,846	70007	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-1]	187	Finished task 7.0 in stage 5.0 (TID 127) in 232 ms on 172.39.156.131 (executor 4) (7/36)
+"
+1797328815859,"INFO	2026-12-15T10:00:15,847	70008	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 34.0 in stage 5.0 (TID 154) (172.39.156.131,executor 4, partition 34, ANY, 10702 bytes) 
+"
+1797328815859,"INFO	2026-12-15T10:00:15,850	70011	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 35.0 in stage 5.0 (TID 155) (172.39.156.131,executor 4, partition 35, ANY, 10702 bytes) 
+"
+1797328815859,"INFO	2026-12-15T10:00:15,852	70013	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-3]	187	Finished task 6.0 in stage 5.0 (TID 126) in 240 ms on 172.39.156.131 (executor 4) (8/36)
+"
+1797328815859,"INFO	2026-12-15T10:00:15,856	70017	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-2]	187	Finished task 18.0 in stage 4.0 (TID 102) in 1917 ms on 172.38.218.18 (executor 3) (29/36)
+"
+1797328815864,"INFO	2026-12-15T10:00:15,864	70025	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-0]	187	Finished task 2.0 in stage 4.0 (TID 86) in 1958 ms on 172.38.218.18 (executor 3) (30/36)
+"
+1797328815867,"INFO	2026-12-15T10:00:15,867	70028	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-1]	187	Finished task 10.0 in stage 4.0 (TID 94) in 1950 ms on 172.38.218.18 (executor 3) (31/36)
+"
+1797328815873,"INFO	2026-12-15T10:00:15,873	70034	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-3]	187	Finished task 19.0 in stage 5.0 (TID 139) in 117 ms on 172.35.37.185 (executor 6) (9/36)
+"
+1797328815876,"INFO	2026-12-15T10:00:15,876	70037	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-2]	187	Finished task 12.0 in stage 5.0 (TID 132) in 236 ms on 172.34.25.120 (executor 1) (10/36)
+"
+1797328815878,"INFO	2026-12-15T10:00:15,878	70039	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-0]	187	Finished task 26.0 in stage 4.0 (TID 110) in 1932 ms on 172.38.218.18 (executor 3) (32/36)
+"
+1797328815880,"INFO	2026-12-15T10:00:15,880	70041	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-1]	187	Finished task 11.0 in stage 5.0 (TID 131) in 249 ms on 172.36.221.208 (executor 9) (11/36)
+"
+1797328815881,"INFO	2026-12-15T10:00:15,881	70042	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-3]	187	Finished task 9.0 in stage 5.0 (TID 129) in 254 ms on 172.34.25.120 (executor 1) (12/36)
+"
+1797328815893,"INFO	2026-12-15T10:00:15,893	70054	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-1]	187	Finished task 17.0 in stage 5.0 (TID 137) in 146 ms on 172.35.37.185 (executor 6) (13/36)
+"
+1797328815894,"INFO	2026-12-15T10:00:15,894	70055	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-0]	187	Finished task 13.0 in stage 5.0 (TID 133) in 245 ms on 172.34.25.120 (executor 1) (14/36)
+"
+1797328815894,"INFO	2026-12-15T10:00:15,894	70055	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-2]	187	Finished task 16.0 in stage 5.0 (TID 136) in 152 ms on 172.35.37.185 (executor 6) (15/36)
+"
+1797328815897,"INFO	2026-12-15T10:00:15,897	70058	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-3]	187	Finished task 18.0 in stage 5.0 (TID 138) in 147 ms on 172.35.37.185 (executor 6) (16/36)
+"
+1797328815898,"INFO	2026-12-15T10:00:15,898	70059	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-0]	187	Finished task 8.0 in stage 5.0 (TID 128) in 278 ms on 172.34.25.120 (executor 1) (17/36)
+"
+1797328815903,"INFO	2026-12-15T10:00:15,903	70064	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-2]	187	Finished task 10.0 in stage 5.0 (TID 130) in 274 ms on 172.36.221.208 (executor 9) (18/36)
+"
+1797328815922,"INFO	2026-12-15T10:00:15,919	70080	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-1]	187	Finished task 15.0 in stage 5.0 (TID 135) in 264 ms on 172.36.221.208 (executor 9) (19/36)
+"
+1797328815925,"INFO	2026-12-15T10:00:15,923	70084	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-3]	187	Finished task 14.0 in stage 5.0 (TID 134) in 273 ms on 172.36.221.208 (executor 9) (20/36)
+"
+1797328815956,"INFO	2026-12-15T10:00:15,955	70116	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-0]	187	Finished task 28.0 in stage 5.0 (TID 148) in 152 ms on 172.39.156.131 (executor 4) (21/36)
+"
+1797328815967,"INFO	2026-12-15T10:00:15,961	70122	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-2]	187	Finished task 29.0 in stage 5.0 (TID 149) in 148 ms on 172.39.156.131 (executor 4) (22/36)
+"
+1797328815971,"INFO	2026-12-15T10:00:15,971	70132	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-1]	187	Finished task 34.0 in stage 5.0 (TID 154) in 123 ms on 172.39.156.131 (executor 4) (23/36)
+"
+1797328815986,"INFO	2026-12-15T10:00:15,985	70146	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-3]	187	Finished task 35.0 in stage 5.0 (TID 155) in 135 ms on 172.39.156.131 (executor 4) (24/36)
+"
+1797328816008,"INFO	2026-12-15T10:00:16,008	70169	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-0]	187	Finished task 22.0 in stage 5.0 (TID 142) in 228 ms on 172.34.8.249 (executor 7) (25/36)
+"
+1797328816035,"INFO	2026-12-15T10:00:16,035	70196	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-2]	187	Finished task 23.0 in stage 5.0 (TID 143) in 252 ms on 172.34.8.249 (executor 7) (26/36)
+"
+1797328816053,"INFO	2026-12-15T10:00:16,052	70213	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-1]	187	Finished task 20.0 in stage 5.0 (TID 140) in 281 ms on 172.34.8.249 (executor 7) (27/36)
+"
+1797328816059,"INFO	2026-12-15T10:00:16,059	70220	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-3]	187	Finished task 21.0 in stage 5.0 (TID 141) in 285 ms on 172.34.8.249 (executor 7) (28/36)
+"
+1797328816091,"INFO	2026-12-15T10:00:16,090	70251	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-0]	187	Finished task 33.0 in stage 5.0 (TID 153) in 250 ms on 172.36.232.175 (executor 8) (29/36)
+"
+1797328816098,"INFO	2026-12-15T10:00:16,097	70258	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-2]	187	Finished task 32.0 in stage 5.0 (TID 152) in 260 ms on 172.36.232.175 (executor 8) (30/36)
+"
+1797328816099,"INFO	2026-12-15T10:00:16,099	70260	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-1]	187	Finished task 30.0 in stage 5.0 (TID 150) in 267 ms on 172.36.232.175 (executor 8) (31/36)
+"
+1797328816109,"INFO	2026-12-15T10:00:16,108	70269	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-3]	187	Finished task 31.0 in stage 5.0 (TID 151) in 273 ms on 172.36.232.175 (executor 8) (32/36)
+"
+1797328820764,"INFO	2026-12-15T10:00:20,763	74924	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-0]	187	Finished task 22.0 in stage 4.0 (TID 106) in 6819 ms on 172.35.99.205 (executor 2) (33/36)
+"
+1797328820764,"INFO	2026-12-15T10:00:20,764	74925	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-1]	187	Finished task 30.0 in stage 4.0 (TID 114) in 6809 ms on 172.35.99.205 (executor 2) (34/36)
+"
+1797328820766,"INFO	2026-12-15T10:00:20,766	74927	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-3]	187	Finished task 14.0 in stage 4.0 (TID 98) in 6845 ms on 172.35.99.205 (executor 2) (35/36)
+"
+1797328820767,"INFO	2026-12-15T10:00:20,767	74928	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-2]	187	Finished task 6.0 in stage 4.0 (TID 90) in 6856 ms on 172.35.99.205 (executor 2) (36/36)
+"
+1797328820767,"INFO	2026-12-15T10:00:20,767	74928	org.apache.spark.scheduler.TaskSchedulerImpl	[task-result-getter-2]	187	Removed TaskSet 4.0 whose tasks have all completed, from pool 
+"
+1797328820769,"INFO	2026-12-15T10:00:20,768	74929	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	ShuffleMapStage 4 (rdd at DynamicFrame.scala:2029) finished in 6918 ms
+"
+1797328820770,"INFO	2026-12-15T10:00:20,770	74931	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	181	looking for newly runnable stages
+"
+1797328820771,"INFO	2026-12-15T10:00:20,770	74931	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	running: HashSet(ShuffleMapStage 5)
+"
+1797328820771,"INFO	2026-12-15T10:00:20,771	74932	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	waiting: HashSet(ResultStage 6)
+"
+1797328820771,"INFO	2026-12-15T10:00:20,771	74932	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	failed: HashSet()
+"
+1797328820772,"INFO	2026-12-15T10:00:20,772	74933	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	Missing parents found for ResultStage 6: List(ShuffleMapStage 5)
+"
+1797328820911,"INFO	2026-12-15T10:00:20,911	75072	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend	[executorStatus-poller]	181	polling for JES executor task status
+"
+1797328820912,"INFO	2026-12-15T10:00:20,911	75072	org.apache.spark.scheduler.cluster.glue.allocator.ExecutorTaskAllocator	[executorStatus-poller]	181	polling for 9 executor task status
+"
+1797328824494,"INFO	2026-12-15T10:00:24,493	78654	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-0]	187	Finished task 27.0 in stage 5.0 (TID 147) in 8701 ms on 172.34.246.185 (executor 5) (33/36)
+"
+1797328824496,"INFO	2026-12-15T10:00:24,495	78656	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-1]	187	Finished task 24.0 in stage 5.0 (TID 144) in 8708 ms on 172.34.246.185 (executor 5) (34/36)
+"
+1797328824496,"INFO	2026-12-15T10:00:24,496	78657	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-3]	187	Finished task 25.0 in stage 5.0 (TID 145) in 8708 ms on 172.34.246.185 (executor 5) (35/36)
+"
+1797328824498,"INFO	2026-12-15T10:00:24,497	78658	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-2]	187	Finished task 26.0 in stage 5.0 (TID 146) in 8707 ms on 172.34.246.185 (executor 5) (36/36)
+"
+1797328824498,"INFO	2026-12-15T10:00:24,498	78659	org.apache.spark.scheduler.TaskSchedulerImpl	[task-result-getter-2]	187	Removed TaskSet 5.0 whose tasks have all completed, from pool 
+"
+1797328824499,"INFO	2026-12-15T10:00:24,498	78659	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	ShuffleMapStage 5 (rdd at DynamicFrame.scala:2029) finished in 10567 ms
+"
+1797328824503,"INFO	2026-12-15T10:00:24,502	78663	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	181	looking for newly runnable stages
+"
+1797328824503,"INFO	2026-12-15T10:00:24,503	78664	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	running: HashSet()
+"
+1797328824503,"INFO	2026-12-15T10:00:24,503	78664	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	waiting: HashSet(ResultStage 6)
+"
+1797328824504,"INFO	2026-12-15T10:00:24,503	78664	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	failed: HashSet()
+"
+1797328824504,"INFO	2026-12-15T10:00:24,504	78665	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	Missing parents found for ResultStage 6: List()
+"
+1797328824506,"INFO	2026-12-15T10:00:24,506	78667	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	Submitting ResultStage 6 (MapPartitionsRDD[35] at filter at DynamicFrame.scala:165), which has no missing parents
+"
+1797328824541,"INFO	2026-12-15T10:00:24,541	78702	org.apache.spark.storage.memory.MemoryStore	[dag-scheduler-event-loop]	187	Block broadcast_12 stored as values in memory (estimated size 238.2 KiB, free 5.8 GiB)
+"
+1797328824545,"INFO	2026-12-15T10:00:24,544	78705	org.apache.spark.storage.memory.MemoryStore	[dag-scheduler-event-loop]	187	Block broadcast_12_piece0 stored as bytes in memory (estimated size 88.8 KiB, actual size: 88.8 KiB, free 5.8 GiB)
+"
+1797328824546,"INFO	2026-12-15T10:00:24,546	78707	org.apache.spark.SparkContext	[dag-scheduler-event-loop]	187	Created broadcast 12 from broadcast at DAGScheduler.scala:1800
+"
+1797328824547,"INFO	2026-12-15T10:00:24,547	78708	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	Submitting 36 missing tasks from ResultStage 6 (MapPartitionsRDD[35] at filter at DynamicFrame.scala:165) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14))
+"
+1797328824547,"INFO	2026-12-15T10:00:24,547	78708	org.apache.spark.scheduler.TaskSchedulerImpl	[dag-scheduler-event-loop]	187	Adding task set 6.0 with 36 tasks resource profile 0
+"
+1797328824552,"INFO	2026-12-15T10:00:24,552	78713	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 0.0 in stage 6.0 (TID 156) (172.35.37.185,executor 6, partition 0, NODE_LOCAL, 10921 bytes) 
+"
+1797328824555,"INFO	2026-12-15T10:00:24,555	78716	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 1.0 in stage 6.0 (TID 157) (172.39.156.131,executor 4, partition 1, NODE_LOCAL, 10921 bytes) 
+"
+1797328824559,"INFO	2026-12-15T10:00:24,558	78719	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 2.0 in stage 6.0 (TID 158) (172.35.37.185,executor 6, partition 2, NODE_LOCAL, 10921 bytes) 
+"
+1797328824560,"INFO	2026-12-15T10:00:24,559	78720	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 3.0 in stage 6.0 (TID 159) (172.39.156.131,executor 4, partition 3, NODE_LOCAL, 10921 bytes) 
+"
+1797328824573,"INFO	2026-12-15T10:00:24,563	78724	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 4.0 in stage 6.0 (TID 160) (172.35.37.185,executor 6, partition 4, NODE_LOCAL, 10921 bytes) 
+"
+1797328824573,"INFO	2026-12-15T10:00:24,566	78727	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 5.0 in stage 6.0 (TID 161) (172.39.156.131,executor 4, partition 5, NODE_LOCAL, 10921 bytes) 
+"
+1797328824573,"INFO	2026-12-15T10:00:24,567	78728	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 6.0 in stage 6.0 (TID 162) (172.35.37.185,executor 6, partition 6, NODE_LOCAL, 10921 bytes) 
+INFO	2026-12-15T10:00:24,567	78728	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 7.0 in stage 6.0 (TID 163) (172.39.156.131,executor 4, partition 7, NODE_LOCAL, 10921 bytes) 
+"
+1797328824573,"INFO	2026-12-15T10:00:24,568	78729	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 8.0 in stage 6.0 (TID 164) (172.36.221.208,executor 9, partition 8, ANY, 10921 bytes) 
+"
+1797328824573,"INFO	2026-12-15T10:00:24,569	78730	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 9.0 in stage 6.0 (TID 165) (172.36.232.175,executor 8, partition 9, ANY, 10921 bytes) 
+"
+1797328824574,"INFO	2026-12-15T10:00:24,569	78730	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 10.0 in stage 6.0 (TID 166) (172.35.99.205,executor 2, partition 10, ANY, 10921 bytes) 
+"
+1797328824574,"INFO	2026-12-15T10:00:24,570	78731	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 11.0 in stage 6.0 (TID 167) (172.34.8.249,executor 7, partition 11, ANY, 10921 bytes) 
+"
+1797328824574,"INFO	2026-12-15T10:00:24,572	78733	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 12.0 in stage 6.0 (TID 168) (172.34.25.120,executor 1, partition 12, ANY, 10921 bytes) 
+"
+1797328824574,"INFO	2026-12-15T10:00:24,573	78734	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 13.0 in stage 6.0 (TID 169) (172.34.246.185,executor 5, partition 13, ANY, 10921 bytes) 
+"
+1797328824574,"INFO	2026-12-15T10:00:24,574	78735	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 14.0 in stage 6.0 (TID 170) (172.38.218.18,executor 3, partition 14, ANY, 10921 bytes) 
+"
+1797328824575,"INFO	2026-12-15T10:00:24,575	78736	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 15.0 in stage 6.0 (TID 171) (172.36.221.208,executor 9, partition 15, ANY, 10921 bytes) 
+"
+1797328824576,"INFO	2026-12-15T10:00:24,576	78737	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 16.0 in stage 6.0 (TID 172) (172.36.232.175,executor 8, partition 16, ANY, 10921 bytes) 
+"
+1797328824577,"INFO	2026-12-15T10:00:24,577	78738	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 17.0 in stage 6.0 (TID 173) (172.35.99.205,executor 2, partition 17, ANY, 10921 bytes) 
+"
+1797328824583,"INFO	2026-12-15T10:00:24,583	78744	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 18.0 in stage 6.0 (TID 174) (172.34.8.249,executor 7, partition 18, ANY, 10921 bytes) 
+"
+1797328824584,"INFO	2026-12-15T10:00:24,584	78745	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 19.0 in stage 6.0 (TID 175) (172.34.25.120,executor 1, partition 19, ANY, 10921 bytes) 
+"
+1797328824585,"INFO	2026-12-15T10:00:24,584	78745	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 20.0 in stage 6.0 (TID 176) (172.34.246.185,executor 5, partition 20, ANY, 10921 bytes) 
+"
+1797328824585,"INFO	2026-12-15T10:00:24,585	78746	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 21.0 in stage 6.0 (TID 177) (172.38.218.18,executor 3, partition 21, ANY, 10921 bytes) 
+"
+1797328824586,"INFO	2026-12-15T10:00:24,586	78747	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 22.0 in stage 6.0 (TID 178) (172.36.221.208,executor 9, partition 22, ANY, 10921 bytes) 
+"
+1797328824587,"INFO	2026-12-15T10:00:24,587	78748	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 23.0 in stage 6.0 (TID 179) (172.36.232.175,executor 8, partition 23, ANY, 10921 bytes) 
+"
+1797328824588,"INFO	2026-12-15T10:00:24,588	78749	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 24.0 in stage 6.0 (TID 180) (172.35.99.205,executor 2, partition 24, ANY, 10921 bytes) 
+"
+1797328824603,"INFO	2026-12-15T10:00:24,592	78753	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 25.0 in stage 6.0 (TID 181) (172.34.8.249,executor 7, partition 25, ANY, 10921 bytes) 
+"
+1797328824603,"INFO	2026-12-15T10:00:24,593	78754	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 26.0 in stage 6.0 (TID 182) (172.34.25.120,executor 1, partition 26, ANY, 10921 bytes) 
+"
+1797328824603,"INFO	2026-12-15T10:00:24,597	78758	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 27.0 in stage 6.0 (TID 183) (172.34.246.185,executor 5, partition 27, ANY, 10921 bytes) 
+"
+1797328824603,"INFO	2026-12-15T10:00:24,597	78758	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 28.0 in stage 6.0 (TID 184) (172.38.218.18,executor 3, partition 28, ANY, 10921 bytes) 
+"
+1797328824603,"INFO	2026-12-15T10:00:24,598	78759	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 29.0 in stage 6.0 (TID 185) (172.36.221.208,executor 9, partition 29, ANY, 10921 bytes) 
+"
+1797328824603,"INFO	2026-12-15T10:00:24,599	78760	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 30.0 in stage 6.0 (TID 186) (172.36.232.175,executor 8, partition 30, ANY, 10921 bytes) 
+"
+1797328824603,"INFO	2026-12-15T10:00:24,599	78760	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 31.0 in stage 6.0 (TID 187) (172.35.99.205,executor 2, partition 31, ANY, 10921 bytes) 
+"
+1797328824603,"INFO	2026-12-15T10:00:24,600	78761	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 32.0 in stage 6.0 (TID 188) (172.34.8.249,executor 7, partition 32, ANY, 10921 bytes) 
+"
+1797328824603,"INFO	2026-12-15T10:00:24,601	78762	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 33.0 in stage 6.0 (TID 189) (172.34.25.120,executor 1, partition 33, ANY, 10921 bytes) 
+"
+1797328824603,"INFO	2026-12-15T10:00:24,601	78762	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 34.0 in stage 6.0 (TID 190) (172.34.246.185,executor 5, partition 34, ANY, 10921 bytes) 
+"
+1797328824606,"INFO	2026-12-15T10:00:24,605	78766	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 35.0 in stage 6.0 (TID 191) (172.38.218.18,executor 3, partition 35, ANY, 10921 bytes) 
+"
+1797328824913,"INFO	2026-12-15T10:00:24,912	79073	org.apache.spark.MapOutputTrackerMasterEndpoint	[dispatcher-event-loop-0]	187	Asked to send map output locations for shuffle 2 to 172.35.37.185:55160
+"
+1797328824915,"INFO	2026-12-15T10:00:24,915	79076	org.apache.spark.MapOutputTrackerMasterEndpoint	[dispatcher-event-loop-2]	187	Asked to send map output locations for shuffle 2 to 172.39.156.131:53544
+"
+1797328824956,"INFO	2026-12-15T10:00:24,955	79116	org.apache.spark.MapOutputTrackerMasterEndpoint	[dispatcher-event-loop-1]	187	Asked to send map output locations for shuffle 2 to 172.34.25.120:57176
+"
+1797328824966,"INFO	2026-12-15T10:00:24,966	79127	org.apache.spark.MapOutputTrackerMasterEndpoint	[dispatcher-event-loop-3]	187	Asked to send map output locations for shuffle 2 to 172.36.221.208:43492
+"
+1797328824993,"INFO	2026-12-15T10:00:24,992	79153	org.apache.spark.MapOutputTrackerMasterEndpoint	[dispatcher-event-loop-0]	187	Asked to send map output locations for shuffle 3 to 172.39.156.131:53544
+"
+1797328824994,"INFO	2026-12-15T10:00:24,994	79155	org.apache.spark.MapOutputTrackerMasterEndpoint	[dispatcher-event-loop-2]	187	Asked to send map output locations for shuffle 2 to 172.38.218.18:41408
+"
+1797328825011,"INFO	2026-12-15T10:00:25,011	79172	org.apache.spark.MapOutputTrackerMasterEndpoint	[dispatcher-event-loop-1]	187	Asked to send map output locations for shuffle 3 to 172.34.25.120:57176
+"
+1797328825019,"INFO	2026-12-15T10:00:25,019	79180	org.apache.spark.MapOutputTrackerMasterEndpoint	[dispatcher-event-loop-3]	187	Asked to send map output locations for shuffle 2 to 172.34.8.249:54812
+"
+1797328825021,"INFO	2026-12-15T10:00:25,020	79181	org.apache.spark.MapOutputTrackerMasterEndpoint	[dispatcher-event-loop-0]	187	Asked to send map output locations for shuffle 2 to 172.36.232.175:44938
+"
+1797328825025,"INFO	2026-12-15T10:00:25,025	79186	org.apache.spark.MapOutputTrackerMasterEndpoint	[dispatcher-event-loop-2]	187	Asked to send map output locations for shuffle 3 to 172.36.221.208:43492
+"
+1797328825076,"INFO	2026-12-15T10:00:25,076	79237	org.apache.spark.MapOutputTrackerMasterEndpoint	[dispatcher-event-loop-1]	187	Asked to send map output locations for shuffle 3 to 172.35.37.185:55160
+"
+1797328825078,"INFO	2026-12-15T10:00:25,078	79239	org.apache.spark.MapOutputTrackerMasterEndpoint	[dispatcher-event-loop-3]	187	Asked to send map output locations for shuffle 2 to 172.35.99.205:56546
+"
+1797328825085,"INFO	2026-12-15T10:00:25,084	79245	org.apache.spark.MapOutputTrackerMasterEndpoint	[dispatcher-event-loop-0]	187	Asked to send map output locations for shuffle 3 to 172.34.8.249:54812
+"
+1797328825086,"INFO	2026-12-15T10:00:25,086	79247	org.apache.spark.MapOutputTrackerMasterEndpoint	[dispatcher-event-loop-2]	187	Asked to send map output locations for shuffle 3 to 172.38.218.18:41408
+"
+1797328825092,"INFO	2026-12-15T10:00:25,092	79253	org.apache.spark.MapOutputTrackerMasterEndpoint	[dispatcher-event-loop-1]	187	Asked to send map output locations for shuffle 3 to 172.36.232.175:44938
+"
+1797328825120,"INFO	2026-12-15T10:00:25,120	79281	org.apache.spark.MapOutputTrackerMasterEndpoint	[dispatcher-event-loop-3]	187	Asked to send map output locations for shuffle 2 to 172.34.246.185:51236
+"
+1797328825392,"INFO	2026-12-15T10:00:25,391	79552	org.apache.spark.MapOutputTrackerMasterEndpoint	[dispatcher-event-loop-0]	187	Asked to send map output locations for shuffle 3 to 172.35.99.205:56546
+"
+1797328825461,"INFO	2026-12-15T10:00:25,461	79622	org.apache.spark.MapOutputTrackerMasterEndpoint	[dispatcher-event-loop-2]	187	Asked to send map output locations for shuffle 3 to 172.34.246.185:51236
+"
+1797328827170,"INFO	2026-12-15T10:00:27,169	81330	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-0]	187	Finished task 1.0 in stage 6.0 (TID 157) in 2616 ms on 172.39.156.131 (executor 4) (1/36)
+"
+1797328827176,"INFO	2026-12-15T10:00:27,175	81336	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-1]	187	Finished task 3.0 in stage 6.0 (TID 159) in 2616 ms on 172.39.156.131 (executor 4) (2/36)
+"
+1797328827177,"INFO	2026-12-15T10:00:27,177	81338	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-3]	187	Finished task 7.0 in stage 6.0 (TID 163) in 2610 ms on 172.39.156.131 (executor 4) (3/36)
+"
+1797328827183,"INFO	2026-12-15T10:00:27,183	81344	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-2]	187	Finished task 5.0 in stage 6.0 (TID 161) in 2617 ms on 172.39.156.131 (executor 4) (4/36)
+"
+1797328827299,"INFO	2026-12-15T10:00:27,299	81460	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-0]	187	Finished task 12.0 in stage 6.0 (TID 168) in 2727 ms on 172.34.25.120 (executor 1) (5/36)
+"
+1797328827301,"INFO	2026-12-15T10:00:27,301	81462	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-1]	187	Finished task 33.0 in stage 6.0 (TID 189) in 2700 ms on 172.34.25.120 (executor 1) (6/36)
+"
+1797328827319,"INFO	2026-12-15T10:00:27,319	81480	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-3]	187	Finished task 26.0 in stage 6.0 (TID 182) in 2727 ms on 172.34.25.120 (executor 1) (7/36)
+"
+1797328827342,"INFO	2026-12-15T10:00:27,342	81503	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-2]	187	Finished task 19.0 in stage 6.0 (TID 175) in 2759 ms on 172.34.25.120 (executor 1) (8/36)
+"
+1797328827450,"INFO	2026-12-15T10:00:27,449	81610	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-0]	187	Finished task 6.0 in stage 6.0 (TID 162) in 2883 ms on 172.35.37.185 (executor 6) (9/36)
+"
+1797328827453,"INFO	2026-12-15T10:00:27,453	81614	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-1]	187	Finished task 0.0 in stage 6.0 (TID 156) in 2904 ms on 172.35.37.185 (executor 6) (10/36)
+"
+1797328827458,"INFO	2026-12-15T10:00:27,457	81618	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-3]	187	Finished task 4.0 in stage 6.0 (TID 160) in 2894 ms on 172.35.37.185 (executor 6) (11/36)
+"
+1797328827458,"INFO	2026-12-15T10:00:27,458	81619	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-2]	187	Finished task 2.0 in stage 6.0 (TID 158) in 2900 ms on 172.35.37.185 (executor 6) (12/36)
+"
+1797328827630,"INFO	2026-12-15T10:00:27,630	81791	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-0]	187	Finished task 28.0 in stage 6.0 (TID 184) in 3032 ms on 172.38.218.18 (executor 3) (13/36)
+"
+1797328827635,"INFO	2026-12-15T10:00:27,635	81796	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-3]	187	Finished task 21.0 in stage 6.0 (TID 177) in 3050 ms on 172.38.218.18 (executor 3) (14/36)
+"
+1797328827636,"INFO	2026-12-15T10:00:27,636	81797	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-1]	187	Finished task 35.0 in stage 6.0 (TID 191) in 3031 ms on 172.38.218.18 (executor 3) (15/36)
+"
+1797328827647,"INFO	2026-12-15T10:00:27,646	81807	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-2]	187	Finished task 29.0 in stage 6.0 (TID 185) in 3048 ms on 172.36.221.208 (executor 9) (16/36)
+"
+1797328827659,"INFO	2026-12-15T10:00:27,659	81820	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-0]	187	Finished task 22.0 in stage 6.0 (TID 178) in 3073 ms on 172.36.221.208 (executor 9) (17/36)
+"
+1797328827664,"INFO	2026-12-15T10:00:27,664	81825	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-3]	187	Finished task 14.0 in stage 6.0 (TID 170) in 3091 ms on 172.38.218.18 (executor 3) (18/36)
+"
+1797328827667,"INFO	2026-12-15T10:00:27,667	81828	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-1]	187	Finished task 8.0 in stage 6.0 (TID 164) in 3099 ms on 172.36.221.208 (executor 9) (19/36)
+"
+1797328827674,"INFO	2026-12-15T10:00:27,674	81835	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-2]	187	Finished task 15.0 in stage 6.0 (TID 171) in 3099 ms on 172.36.221.208 (executor 9) (20/36)
+"
+1797328827687,"INFO	2026-12-15T10:00:27,687	81848	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-0]	187	Finished task 25.0 in stage 6.0 (TID 181) in 3095 ms on 172.34.8.249 (executor 7) (21/36)
+"
+1797328827703,"INFO	2026-12-15T10:00:27,695	81856	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-3]	187	Finished task 30.0 in stage 6.0 (TID 186) in 3096 ms on 172.36.232.175 (executor 8) (22/36)
+"
+1797328827703,"INFO	2026-12-15T10:00:27,696	81857	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-3]	187	Finished task 9.0 in stage 6.0 (TID 165) in 3128 ms on 172.36.232.175 (executor 8) (23/36)
+"
+1797328827703,"INFO	2026-12-15T10:00:27,697	81858	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-2]	187	Finished task 32.0 in stage 6.0 (TID 188) in 3097 ms on 172.34.8.249 (executor 7) (24/36)
+"
+1797328827703,"INFO	2026-12-15T10:00:27,699	81860	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-0]	187	Finished task 11.0 in stage 6.0 (TID 167) in 3129 ms on 172.34.8.249 (executor 7) (25/36)
+"
+1797328827703,"INFO	2026-12-15T10:00:27,700	81861	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-0]	187	Finished task 23.0 in stage 6.0 (TID 179) in 3113 ms on 172.36.232.175 (executor 8) (26/36)
+"
+1797328827703,"INFO	2026-12-15T10:00:27,701	81862	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-2]	187	Finished task 18.0 in stage 6.0 (TID 174) in 3118 ms on 172.34.8.249 (executor 7) (27/36)
+"
+1797328827703,"INFO	2026-12-15T10:00:27,702	81863	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-2]	187	Finished task 16.0 in stage 6.0 (TID 172) in 3126 ms on 172.36.232.175 (executor 8) (28/36)
+"
+1797328828123,"INFO	2026-12-15T10:00:28,122	82283	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-3]	187	Finished task 24.0 in stage 6.0 (TID 180) in 3535 ms on 172.35.99.205 (executor 2) (29/36)
+"
+1797328828136,"INFO	2026-12-15T10:00:28,136	82297	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-1]	187	Finished task 10.0 in stage 6.0 (TID 166) in 3566 ms on 172.35.99.205 (executor 2) (30/36)
+"
+1797328828136,"INFO	2026-12-15T10:00:28,136	82297	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-0]	187	Finished task 31.0 in stage 6.0 (TID 187) in 3537 ms on 172.35.99.205 (executor 2) (31/36)
+"
+1797328828148,"INFO	2026-12-15T10:00:28,147	82308	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-2]	187	Finished task 17.0 in stage 6.0 (TID 173) in 3570 ms on 172.35.99.205 (executor 2) (32/36)
+"
+1797328828266,"INFO	2026-12-15T10:00:28,265	82426	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-3]	187	Finished task 27.0 in stage 6.0 (TID 183) in 3668 ms on 172.34.246.185 (executor 5) (33/36)
+"
+1797328828269,"INFO	2026-12-15T10:00:28,268	82429	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-1]	187	Finished task 13.0 in stage 6.0 (TID 169) in 3695 ms on 172.34.246.185 (executor 5) (34/36)
+"
+1797328828275,"INFO	2026-12-15T10:00:28,275	82436	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-0]	187	Finished task 34.0 in stage 6.0 (TID 190) in 3674 ms on 172.34.246.185 (executor 5) (35/36)
+"
+1797328828277,"INFO	2026-12-15T10:00:28,276	82437	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-2]	187	Finished task 20.0 in stage 6.0 (TID 176) in 3692 ms on 172.34.246.185 (executor 5) (36/36)
+"
+1797328828277,"INFO	2026-12-15T10:00:28,277	82438	org.apache.spark.scheduler.TaskSchedulerImpl	[task-result-getter-2]	187	Removed TaskSet 6.0 whose tasks have all completed, from pool 
+"
+1797328828278,"INFO	2026-12-15T10:00:28,277	82438	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	ResultStage 6 (runJob at HadoopWriters.scala:129) finished in 3763 ms
+"
+1797328828279,"INFO	2026-12-15T10:00:28,278	82439	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	Job 2 is finished. Cancelling potential speculative or zombie tasks for this job
+"
+1797328828280,"INFO	2026-12-15T10:00:28,280	82441	org.apache.spark.scheduler.TaskSchedulerImpl	[dag-scheduler-event-loop]	187	Canceling stage 6
+"
+1797328828285,"INFO	2026-12-15T10:00:28,285	82446	org.apache.spark.scheduler.TaskSchedulerImpl	[dag-scheduler-event-loop]	187	Killing all running tasks in stage 6: Stage finished
+"
+1797328828286,"INFO	2026-12-15T10:00:28,286	82447	org.apache.spark.scheduler.DAGScheduler	[Thread-10]	187	Job 2 finished: runJob at HadoopWriters.scala:129, took 14454.975799 ms
+"
+1797328828288,"INFO	2026-12-15T10:00:28,288	82449	com.amazonaws.services.glue.sinks.HadoopDataSink	[Thread-10]	268	enableUpdateCatalog = true
+"
+1797328828289,"INFO	2026-12-15T10:00:28,288	82449	com.amazonaws.services.glue.sinks.HadoopDataSink	[Thread-10]	269	partitionKeys is empty - true
+"
+1797328828290,"INFO	2026-12-15T10:00:28,289	82450	com.amazonaws.services.glue.sinks.HadoopDataSink	[Thread-10]	270	nameSpace: d609_db, table: machine_learning_curated
+"
+1797328828405,"INFO	2026-12-15T10:00:28,405	82566	com.amazonaws.services.glue.sinks.HadoopDataSink	[Thread-10]	363	Table machine_learning_curated not found in database d609_db with catalogId of , creating a new one.
+"
+1797328828408,"INFO	2026-12-15T10:00:28,408	82569	com.amazonaws.services.glue.util.Job$	[Thread-10]	94	runId Method is Invoked 
+"
+1797328828408,"INFO	2026-12-15T10:00:28,408	82569	com.amazonaws.services.glue.util.Job$	[Thread-10]	103	Job run ID under runId method is jr_6e85f50588cb30156fd23a216bfdab9a4bd22e43840a3b19f254b11ee6962725 
+"
+1797328828427,"INFO	2026-12-15T10:00:28,426	82587	com.amazonaws.services.glue.sinks.HadoopDataSink	[Thread-10]	422	UpdateCatalog: creating table with input : TableInput(Name=machine_learning_curated, StorageDescriptor=StorageDescriptor(Columns=[Column(Name=customername, Type=string), Column(Name=email, Type=string), Column(Name=phone, Type=string), Column(Name=birthday, Type=string), Column(Name=serialnumber, Type=string), Column(Name=registrationdate, Type=bigint), Column(Name=lastupdatedate, Type=bigint), Column(Name=sharewithresearchasofdate, Type=bigint), Column(Name=right_sensorreadingtime, Type=bigint), Column(Name=right_distancefromobject, Type=int), Column(Name=x, Type=double), Column(Name=y, Type=double), Column(Name=z, Type=double), Column(Name=user, Type=string), Column(Name=timestamp, Type=bigint)], Location=s3://d609-bucket/machine_learning/curated/, InputFormat=org.apache.hadoop.mapred.TextInputFormat, OutputFormat=org.apache.hadoop.hive.ql.io.HiveIgnoreKeyTextOutputFormat, SerdeInfo=SerDeInfo(SerializationLibrary=org.openx.data.jsonserde.JsonSerDe, Parameters={})), PartitionKeys=[], TableType=EXTERNAL_TABLE, Parameters={CreatedByJob=machine_learning_curated, CreatedByJobRun=jr_6e85f50588cb30156fd23a216bfdab9a4bd22e43840a3b19f254b11ee6962725, classification=json})
+"
+1797328828677,"INFO	2026-12-15T10:00:28,676	82837	com.amazonaws.services.glue.sinks.HadoopDataSink	[Thread-10]	436	Table machine_learning_curated created successfully in database d609_db with catalogId of 
+"
+1797328828852,"INFO	2026-12-15T10:00:28,852	83013	com.amazonaws.services.glue.sinks.HadoopDataSink	[Thread-10]	456	Succeeded to retrieve created table machine_learning_curated in database d609_db after job run with catalogId 
+"
+1797328828993,"INFO	2026-12-15T10:00:28,993	83154	com.amazonaws.services.glue.ProcessLauncher	[main]	181	postprocessing
+"
+1797328828993,"INFO	2026-12-15T10:00:28,993	83154	com.amazonaws.services.glue.ProcessLauncher	[main]	662	Enhance failure reason and emit cloudwatch error metrics.
+"
+1797328829013,"INFO	2026-12-15T10:00:29,012	83173	com.amazonaws.services.glue.CloudWatchMetricsEmitter	[main]	34	Emit job error metrics
+"
+1797328829060,"INFO	2026-12-15T10:00:29,060	83221	com.amazonaws.services.glue.LogPusher	[main]	181	stopping
+"
+1797328829063,"INFO	2026-12-15T10:00:29,063	83224	org.apache.spark.SparkContext	[shutdown-hook-0]	181	Invoking stop() from shutdown hook
+"
+1797328829064,"INFO	2026-12-15T10:00:29,064	83225	org.apache.spark.SparkContext	[shutdown-hook-0]	187	SparkContext is stopping with exitCode 0 from run at Executors.java:539.
+"
+1797328829067,"INFO	2026-12-15T10:00:29,067	83228	com.amazonaws.services.glueexceptionanalysis.EventLogFileWriter	[spark-listener-group-shared]	70	Logs, events processed and insights are written to file /tmp/glue-exception-analysis-logs/spark-application-1797328760841
+"
+1797328829070,"INFO	2026-12-15T10:00:29,070	83231	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend	[shutdown-hook-0]	181	Stopping JES Scheduler Backend.
+"
+1797328829071,"INFO	2026-12-15T10:00:29,071	83232	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend	[shutdown-hook-0]	181	Shutting down all executors
+"
+1797328829072,"INFO	2026-12-15T10:00:29,072	83233	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend$JESAsSchedulerBackendEndpoint	[dispatcher-CoarseGrainedScheduler]	181	Asking each executor to shut down
+"
+1797328829092,"INFO	2026-12-15T10:00:29,092	83253	org.apache.spark.MapOutputTrackerMasterEndpoint	[dispatcher-event-loop-3]	181	MapOutputTrackerMasterEndpoint stopped!
+"
+1797328829103,"INFO	2026-12-15T10:00:29,103	83264	org.apache.spark.storage.memory.MemoryStore	[shutdown-hook-0]	181	MemoryStore cleared
+"
+1797328829105,"INFO	2026-12-15T10:00:29,105	83266	org.apache.spark.storage.BlockManager	[shutdown-hook-0]	181	BlockManager stopped
+"
+1797328829113,"INFO	2026-12-15T10:00:29,113	83274	org.apache.spark.storage.BlockManagerMaster	[shutdown-hook-0]	181	BlockManagerMaster stopped
+"
+1797328829175,"INFO	2026-12-15T10:00:29,174	83335	org.apache.spark.scheduler.OutputCommitCoordinator$OutputCommitCoordinatorEndpoint	[dispatcher-event-loop-3]	181	OutputCommitCoordinator stopped!
+"
+1797328829334,"INFO	2026-12-15T10:00:29,334	83495	org.apache.spark.SparkContext	[shutdown-hook-0]	187	Successfully stopped SparkContext (Uptime: 70517 ms)
+"
+1797328829335,"INFO	2026-12-15T10:00:29,335	83496	com.amazonaws.services.glue.LogPusher	[shutdown-hook-0]	181	uploading file:///var/log/spark/apps to s3://aws-glue-assets-423672583255-us-east-1/sparkHistoryLogs/
+"

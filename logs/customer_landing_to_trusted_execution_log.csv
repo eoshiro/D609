@@ -1,0 +1,409 @@
+timestamp,message
+1797319649192,"INFO	2026-12-15T07:27:29,191	19916	org.apache.spark.deploy.glue.client.GlueTaskGroupRMClient	[executorAllocator]	181	creating executor task for executor 3; clientToken gr_tg-98e994b3b5d369df05263d56f925379e6951baea_e_3_a_spark-application-1797319648118_p_1
+"
+1797319649192,"INFO	2026-12-15T07:27:29,192	19917	org.apache.spark.deploy.glue.client.GlueTaskGroupRMClient	[executorAllocator]	181	Sending request to JES
+"
+1797319649196,"INFO	2026-12-15T07:27:29,196	19921	org.apache.spark.deploy.history.RollingEventLogFilesWriter	[Thread-10]	187	Logging events to file:/var/log/spark/apps/eventlog_v2_spark-application-1797319648118/events_1_spark-application-1797319648118
+"
+1797319649406,"INFO	2026-12-15T07:27:29,406	20131	com.amazonaws.services.glueexceptionanalysis.EventLogFileWriter	[Thread-10]	51	Started file writer for com.amazonaws.services.glueexceptionanalysis.EventLogFileWriter
+"
+1797319649412,"INFO	2026-12-15T07:27:29,411	20136	org.apache.spark.deploy.glue.client.GlueTaskGroupRMClient	[executorAllocator]	181	createChildTask API response code 200
+"
+1797319649412,"INFO	2026-12-15T07:27:29,412	20137	org.apache.spark.scheduler.cluster.glue.allocator.ExecutorTaskAllocator	[executorAllocator]	181	executor task g-62d5d904b3fecf45a52c8202106dc9d1eac13c40 created for executor 3 in resource profile 0
+INFO	2026-12-15T07:27:29,412	20137	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend	[executorAllocator]	181	Creating executors task for application spark-application-1797319648118 with resource profile 0
+"
+1797319649413,"INFO	2026-12-15T07:27:29,412	20137	org.apache.spark.scheduler.cluster.glue.allocator.ExecutorTaskAllocator	[executorAllocator]	181	Creating new task with arguments List(--driver-url, spark://CoarseGrainedScheduler@172.36.224.241:45167, --executor-id, 4, --app-id, spark-application-1797319648118, --cores, 4, --resourceProfileId, 0)
+"
+1797319649413,"INFO	2026-12-15T07:27:29,413	20138	org.apache.spark.deploy.glue.client.GlueTaskGroupRMClient	[executorAllocator]	181	creating executor task for executor 4; clientToken gr_tg-98e994b3b5d369df05263d56f925379e6951baea_e_4_a_spark-application-1797319648118_p_1
+"
+1797319649413,"INFO	2026-12-15T07:27:29,413	20138	org.apache.spark.deploy.glue.client.GlueTaskGroupRMClient	[executorAllocator]	181	Sending request to JES
+"
+1797319649436,"INFO	2026-12-15T07:27:29,436	20161	com.amazonaws.services.gluedi.sensei.autodebugging.writers.AutoDebuggingEventLogFileWriter	[Thread-10]	62	Started file writer.
+"
+1797319649488,"INFO	2026-12-15T07:27:29,487	20212	org.apache.spark.SparkContext	[Thread-10]	187	Registered listenercom.amazonaws.services.glueexceptionanalysis.GlueExceptionAnalysisListener
+"
+1797319649488,"INFO	2026-12-15T07:27:29,488	20213	org.apache.spark.SparkContext	[Thread-10]	187	Registered listenercom.amazonaws.services.gluedi.sensei.autodebugging.listeners.AutoDebuggingListener
+"
+1797319649518,"INFO	2026-12-15T07:27:29,517	20242	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend	[Thread-10]	181	getDriverLogUrls Map()
+"
+1797319649547,"INFO	2026-12-15T07:27:29,546	20271	org.apache.spark.executor.ExecutorLogUrlHandler	[Thread-10]	187	Fail to renew executor log urls: some of required attributes are missing in app's event log.. Required: Set(CONTAINER_ID) / available: Set(). Falling back to show app's original log urls.
+"
+1797319649550,"INFO	2026-12-15T07:27:29,550	20275	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend	[Thread-10]	187	SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+"
+1797319649626,"INFO	2026-12-15T07:27:29,625	20350	org.apache.spark.deploy.glue.client.GlueTaskGroupRMClient	[executorAllocator]	181	createChildTask API response code 200
+"
+1797319649627,"INFO	2026-12-15T07:27:29,627	20352	org.apache.spark.scheduler.cluster.glue.allocator.ExecutorTaskAllocator	[executorAllocator]	181	executor task g-d6c863ac61e2ed49917d2d698e8bfa56e5b97d5c created for executor 4 in resource profile 0
+"
+1797319649627,"INFO	2026-12-15T07:27:29,627	20352	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend	[executorAllocator]	181	Creating executors task for application spark-application-1797319648118 with resource profile 0
+"
+1797319649628,"INFO	2026-12-15T07:27:29,628	20353	org.apache.spark.scheduler.cluster.glue.allocator.ExecutorTaskAllocator	[executorAllocator]	181	Creating new task with arguments List(--driver-url, spark://CoarseGrainedScheduler@172.36.224.241:45167, --executor-id, 5, --app-id, spark-application-1797319648118, --cores, 4, --resourceProfileId, 0)
+"
+1797319649629,"INFO	2026-12-15T07:27:29,629	20354	org.apache.spark.deploy.glue.client.GlueTaskGroupRMClient	[executorAllocator]	181	creating executor task for executor 5; clientToken gr_tg-98e994b3b5d369df05263d56f925379e6951baea_e_5_a_spark-application-1797319648118_p_1
+"
+1797319649630,"INFO	2026-12-15T07:27:29,629	20354	org.apache.spark.deploy.glue.client.GlueTaskGroupRMClient	[executorAllocator]	181	Sending request to JES
+"
+1797319649819,"INFO	2026-12-15T07:27:29,818	20543	org.apache.spark.deploy.glue.client.GlueTaskGroupRMClient	[executorAllocator]	181	createChildTask API response code 200
+"
+1797319649820,"INFO	2026-12-15T07:27:29,819	20544	org.apache.spark.scheduler.cluster.glue.allocator.ExecutorTaskAllocator	[executorAllocator]	181	executor task g-c4abe4fe5770e1e4ebd9deaa10a0bfd1d0d0a8d3 created for executor 5 in resource profile 0
+"
+1797319649820,"INFO	2026-12-15T07:27:29,820	20545	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend	[executorAllocator]	181	Creating executors task for application spark-application-1797319648118 with resource profile 0
+"
+1797319649821,"INFO	2026-12-15T07:27:29,821	20546	org.apache.spark.scheduler.cluster.glue.allocator.ExecutorTaskAllocator	[executorAllocator]	181	Creating new task with arguments List(--driver-url, spark://CoarseGrainedScheduler@172.36.224.241:45167, --executor-id, 6, --app-id, spark-application-1797319648118, --cores, 4, --resourceProfileId, 0)
+"
+1797319649821,"INFO	2026-12-15T07:27:29,821	20546	org.apache.spark.deploy.glue.client.GlueTaskGroupRMClient	[executorAllocator]	181	creating executor task for executor 6; clientToken gr_tg-98e994b3b5d369df05263d56f925379e6951baea_e_6_a_spark-application-1797319648118_p_1
+"
+1797319649821,"INFO	2026-12-15T07:27:29,821	20546	org.apache.spark.deploy.glue.client.GlueTaskGroupRMClient	[executorAllocator]	181	Sending request to JES
+"
+1797319650015,"INFO	2026-12-15T07:27:30,015	20740	org.apache.spark.deploy.glue.client.GlueTaskGroupRMClient	[executorAllocator]	181	createChildTask API response code 200
+"
+1797319650015,"INFO	2026-12-15T07:27:30,015	20740	org.apache.spark.scheduler.cluster.glue.allocator.ExecutorTaskAllocator	[executorAllocator]	181	executor task g-05f68c43be637a1f22c00d8955618b542a6256d9 created for executor 6 in resource profile 0
+"
+1797319650015,"INFO	2026-12-15T07:27:30,015	20740	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend	[executorAllocator]	181	Creating executors task for application spark-application-1797319648118 with resource profile 0
+"
+1797319650018,"INFO	2026-12-15T07:27:30,016	20741	org.apache.spark.scheduler.cluster.glue.allocator.ExecutorTaskAllocator	[executorAllocator]	181	Creating new task with arguments List(--driver-url, spark://CoarseGrainedScheduler@172.36.224.241:45167, --executor-id, 7, --app-id, spark-application-1797319648118, --cores, 4, --resourceProfileId, 0)
+INFO	2026-12-15T07:27:30,016	20741	org.apache.spark.deploy.glue.client.GlueTaskGroupRMClient	[executorAllocator]	181	creating executor task for executor 7; clientToken gr_tg-98e994b3b5d369df05263d56f925379e6951baea_e_7_a_spark-application-1797319648118_p_1
+INFO	2026-12-15T07:27:30,016	20741	org.apache.spark.deploy.glue.client.GlueTaskGroupRMClient	[executorAllocator]	181	Sending request to JES
+"
+1797319650219,"INFO	2026-12-15T07:27:30,218	20943	org.apache.spark.deploy.glue.client.GlueTaskGroupRMClient	[executorAllocator]	181	createChildTask API response code 200
+"
+1797319650219,"INFO	2026-12-15T07:27:30,219	20944	org.apache.spark.scheduler.cluster.glue.allocator.ExecutorTaskAllocator	[executorAllocator]	181	executor task g-2902ab33c973f3dbba740d4292e3c2013d2446ee created for executor 7 in resource profile 0
+"
+1797319650219,"INFO	2026-12-15T07:27:30,219	20944	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend	[executorAllocator]	181	Creating executors task for application spark-application-1797319648118 with resource profile 0
+"
+1797319650220,"INFO	2026-12-15T07:27:30,220	20945	org.apache.spark.scheduler.cluster.glue.allocator.ExecutorTaskAllocator	[executorAllocator]	181	Creating new task with arguments List(--driver-url, spark://CoarseGrainedScheduler@172.36.224.241:45167, --executor-id, 8, --app-id, spark-application-1797319648118, --cores, 4, --resourceProfileId, 0)
+"
+1797319650221,"INFO	2026-12-15T07:27:30,221	20946	org.apache.spark.deploy.glue.client.GlueTaskGroupRMClient	[executorAllocator]	181	creating executor task for executor 8; clientToken gr_tg-98e994b3b5d369df05263d56f925379e6951baea_e_8_a_spark-application-1797319648118_p_1
+"
+1797319650238,"INFO	2026-12-15T07:27:30,221	20946	org.apache.spark.deploy.glue.client.GlueTaskGroupRMClient	[executorAllocator]	181	Sending request to JES
+"
+1797319650403,"INFO	2026-12-15T07:27:30,402	21127	org.apache.spark.deploy.glue.client.GlueTaskGroupRMClient	[executorAllocator]	181	createChildTask API response code 200
+"
+1797319650403,"INFO	2026-12-15T07:27:30,403	21128	org.apache.spark.scheduler.cluster.glue.allocator.ExecutorTaskAllocator	[executorAllocator]	181	executor task g-5706187ea6ba6e034923035781d00db7150df036 created for executor 8 in resource profile 0
+"
+1797319650403,"INFO	2026-12-15T07:27:30,403	21128	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend	[executorAllocator]	181	Creating executors task for application spark-application-1797319648118 with resource profile 0
+"
+1797319650404,"INFO	2026-12-15T07:27:30,404	21129	org.apache.spark.scheduler.cluster.glue.allocator.ExecutorTaskAllocator	[executorAllocator]	181	Creating new task with arguments List(--driver-url, spark://CoarseGrainedScheduler@172.36.224.241:45167, --executor-id, 9, --app-id, spark-application-1797319648118, --cores, 4, --resourceProfileId, 0)
+"
+1797319650404,"INFO	2026-12-15T07:27:30,404	21129	org.apache.spark.deploy.glue.client.GlueTaskGroupRMClient	[executorAllocator]	181	creating executor task for executor 9; clientToken gr_tg-98e994b3b5d369df05263d56f925379e6951baea_e_9_a_spark-application-1797319648118_p_1
+"
+1797319650405,"INFO	2026-12-15T07:27:30,404	21129	org.apache.spark.deploy.glue.client.GlueTaskGroupRMClient	[executorAllocator]	181	Sending request to JES
+"
+1797319650599,"INFO	2026-12-15T07:27:30,598	21323	org.apache.spark.deploy.glue.client.GlueTaskGroupRMClient	[executorAllocator]	181	createChildTask API response code 200
+"
+1797319650599,"INFO	2026-12-15T07:27:30,599	21324	org.apache.spark.scheduler.cluster.glue.allocator.ExecutorTaskAllocator	[executorAllocator]	181	executor task g-2d4a21604dc46a25e53522bac9802135999ec5af created for executor 9 in resource profile 0
+"
+1797319654585,"INFO	2026-12-15T07:27:34,584	25309	com.amazonaws.services.glue.GlueContext	[Thread-10]	123	GlueMetrics configured and enabled
+"
+1797319654588,"INFO	2026-12-15T07:27:34,587	25312	org.apache.spark.metrics.source.ObservabilityTaskInfoRecorderListener	[Thread-10]	28	ThroughputMetricsSource is initiated
+"
+1797319654590,"INFO	2026-12-15T07:27:34,589	25314	org.apache.spark.metrics.source.ObservabilityTaskInfoRecorderListener	[Thread-10]	53	ResourceUtilizationMetricsSource is initiated
+"
+1797319654591,"INFO	2026-12-15T07:27:34,591	25316	org.apache.spark.metrics.source.StageSkewness	[Thread-10]	29	[Observability] Skewness metric using Skewness Factor = 5
+"
+1797319654593,"INFO	2026-12-15T07:27:34,592	25317	org.apache.spark.metrics.source.ObservabilityTaskInfoRecorderListener	[Thread-10]	68	PerformanceMetricsSource is initiated
+"
+1797319654593,"INFO	2026-12-15T07:27:34,593	25318	com.amazonaws.services.glue.GlueContext	[Thread-10]	131	ObservabilityMetrics configured and enabled
+"
+1797319654621,"INFO	2026-12-15T07:27:34,621	25346	com.amazonaws.services.glue.util.Job$	[Thread-10]	94	runId Method is Invoked 
+"
+1797319654622,"INFO	2026-12-15T07:27:34,621	25346	com.amazonaws.services.glue.util.Job$	[Thread-10]	103	Job run ID under runId method is jr_6c16c1631c6fdb18cea96436d665aba386748a053fcdec3d24376f3f9f8e86f2 
+"
+1797319654628,"INFO	2026-12-15T07:27:34,628	25353	org.apache.hadoop.fs.s3a.EMRFSToS3AConfigMapping	[Thread-10]	222	Mapping EMRFS config fs.s3.buffer.dir to S3A config fs.s3a.buffer.dir
+"
+1797319654628,"INFO	2026-12-15T07:27:34,628	25353	org.apache.hadoop.fs.s3a.EMRFSToS3AConfigMapping	[Thread-10]	234	Mapping EMRFS config fs.s3.maxConnections to S3A config fs.s3a.connection.maximum
+"
+1797319654644,"INFO	2026-12-15T07:27:34,644	25369	com.amazonaws.services.glue.util.FileListPersistence	[Thread-10]	37	create FileListPersistence with conf: fs.s3.serverSideEncryption.kms.keyId: None
+"
+1797319654647,"INFO	2026-12-15T07:27:34,646	25371	com.amazonaws.services.glue.utils.EndpointConfig$	[Thread-10]	34	 STAGE is prod
+"
+1797319654648,"INFO	2026-12-15T07:27:34,647	25372	com.amazonaws.services.glue.utils.EndpointConfig$	[Thread-10]	88	Endpoints: {credentials_provider=com.amazonaws.auth.DefaultAWSCredentialsProviderChain, glue.endpoint=https://glue.us-east-1.amazonaws.com, lakeformation.endpoint=https://lakeformation.us-east-1.amazonaws.com, jes.endpoint=https://glue-jes-prod.us-east-1.amazonaws.com, region=us-east-1}
+"
+1797319654734,"INFO	2026-12-15T07:27:34,733	25458	com.amazonaws.services.glue.util.AvroReaderUtil$	[Thread-10]	245	Creating default Avro field parser for version 1.7.
+"
+1797319654901,"INFO	2026-12-15T07:27:34,901	25626	org.apache.spark.storage.memory.MemoryStore	[Thread-10]	187	MemoryStore started with capacity 5.8 GiB
+"
+1797319654967,"INFO	2026-12-15T07:27:34,967	25692	org.apache.spark.storage.memory.MemoryStore	[Thread-10]	187	Block broadcast_0 stored as values in memory (estimated size 243.1 KiB, free 5.8 GiB)
+"
+1797319655087,"INFO	2026-12-15T07:27:35,086	25811	org.apache.spark.storage.memory.MemoryStore	[Thread-10]	187	Block broadcast_0_piece0 stored as bytes in memory (estimated size 40.6 KiB, actual size: 40.6 KiB, free 5.8 GiB)
+"
+1797319655096,"INFO	2026-12-15T07:27:35,096	25821	org.apache.spark.SparkContext	[Thread-10]	187	Created broadcast 0 from broadcast at DynamoConnection.scala:55
+"
+1797319655113,"INFO	2026-12-15T07:27:35,113	25838	org.apache.spark.storage.memory.MemoryStore	[Thread-10]	187	Block broadcast_1 stored as values in memory (estimated size 243.1 KiB, free 5.8 GiB)
+"
+1797319655131,"INFO	2026-12-15T07:27:35,130	25855	org.apache.spark.storage.memory.MemoryStore	[Thread-10]	187	Block broadcast_1_piece0 stored as bytes in memory (estimated size 40.6 KiB, actual size: 40.6 KiB, free 5.8 GiB)
+"
+1797319655133,"INFO	2026-12-15T07:27:35,132	25857	org.apache.spark.SparkContext	[Thread-10]	187	Created broadcast 1 from broadcast at DynamoConnection.scala:55
+"
+1797319655151,"INFO	2026-12-15T07:27:35,143	25868	com.amazonaws.services.glue.util.JobBookmark$	[Thread-10]	71	jobbookmark is not enabled, do not init AWSGlueJobBookMarkService
+"
+1797319655207,"INFO	2026-12-15T07:27:35,207	25932	com.amazonaws.services.glue.utils.AWSClientUtils$	[Thread-10]	60	AWSClientUtils: getGlueClient. proxy host null, proxy port 0
+"
+1797319656175,"INFO	2026-12-15T07:27:36,175	26900	com.amazonaws.services.glue.GlueContext	[Thread-10]	292	getCatalogSource: catalogId: null, nameSpace: d609_db, tableName: customer_landing, isRegisteredWithLakeFormation: false
+"
+1797319656191,"INFO	2026-12-15T07:27:36,191	26916	com.amazonaws.services.glue.GlueContext	[Thread-10]	384	classification json
+"
+1797319656577,"INFO	2026-12-15T07:27:36,577	27302	com.amazonaws.services.glue.GlueContext	[Thread-10]	181	No of partitions from catalog are 0.  consider catalogPartitionPredicate to reduce the number of partitions to scan through
+"
+1797319656578,"INFO	2026-12-15T07:27:36,578	27303	com.amazonaws.services.glue.GlueContext	[Thread-10]	472	location s3://d609-bucket/customer/landing/
+"
+1797319656584,"INFO	2026-12-15T07:27:36,583	27308	com.amazonaws.services.glue.GlueContext	[Thread-10]	929	Glue secret manager integration: secretId is not provided.
+"
+1797319657028,"INFO	2026-12-15T07:27:37,028	27753	com.amazonaws.services.glue.GlueContext	[Thread-10]	1061	The DataSource in action : com.amazonaws.services.glue.HadoopDataSource
+"
+1797319657118,"INFO	2026-12-15T07:27:37,118	27843	com.amazonaws.services.glue.hadoop.PartitionFilesListerUsingBookmark	[Thread-10]	391	IncompletePartitionFilter(partitionCreationEpoch=0, incompletePartition=)
+"
+1797319657119,"INFO	2026-12-15T07:27:37,118	27843	com.amazonaws.services.glue.hadoop.PartitionFilesListerUsingBookmark	[Thread-10]	392	newPartitionFilter(partitionCreationEpoch=0, oldPartitions=Set())
+"
+1797319657119,"INFO	2026-12-15T07:27:37,119	27844	com.amazonaws.services.glue.hadoop.PartitionFilesListerUsingBookmark	[Thread-10]	393	UnprocessedPartitionFilter(partitionCreationEpoch=0, oldPartitions=Set())
+"
+1797319657121,"INFO	2026-12-15T07:27:37,120	27845	com.amazonaws.services.glue.hadoop.PartitionFilesListerUsingBookmark	[Thread-10]	398	last job run range: low inconsistency range begin: 1970-01-01T00:00:00Z, 
+ job run range begin: 1970-01-01T00:00:00Z, 
+ high inconsistency range begin: 2026-12-15T07:12:37.109498261Z, 
+ job run range end: 2026-12-15T07:27:37.109498261Z
+"
+1797319657182,"INFO	2026-12-15T07:27:37,179	27904	org.apache.hadoop.fs.s3a.EMRFSToS3AConfigMapping	[Thread-10]	222	Mapping EMRFS config fs.s3.buffer.dir to S3A config fs.s3a.buffer.dir
+INFO	2026-12-15T07:27:37,180	27905	org.apache.hadoop.fs.s3a.EMRFSToS3AConfigMapping	[Thread-10]	234	Mapping EMRFS config fs.s3.maxConnections to S3A config fs.s3a.connection.maximum
+"
+1797319657699,"INFO	2026-12-15T07:27:37,698	28423	com.amazonaws.services.glue.hadoop.PartitionFilesListerUsingBookmark	[ForkJoinPool-2-worker-1]	421	After initial job bookmarks filter, processing 100.00% of 1 files in partition DynamicFramePartition(com.amazonaws.services.glue.DynamicRecord@a0139eb8,s3://d609-bucket/customer/landing/,0).
+"
+1797319657705,"INFO	2026-12-15T07:27:37,704	28429	com.amazonaws.services.glue.HadoopDataSource	[Thread-10]	566	nonSplittable: false, disableSplitting: false, catalogCompressionNotSplittable: false, groupFilesTapeOption: none, format: json, isColumnar: false
+"
+1797319657750,"INFO	2026-12-15T07:27:37,749	28474	com.hadoop.compression.lzo.GPLNativeCodeLoader	[Thread-10]	34	Loaded native gpl library
+"
+1797319657754,"INFO	2026-12-15T07:27:37,753	28478	com.hadoop.compression.lzo.LzoCodec	[Thread-10]	76	Successfully loaded & initialized native-lzo library [hadoop-lzo rev 049362b7cf53ff5f739d6b1532457f2c6cd495e8]
+"
+1797319657804,"INFO	2026-12-15T07:27:37,804	28529	org.apache.spark.storage.memory.MemoryStore	[Thread-10]	187	Block broadcast_2 stored as values in memory (estimated size 245.4 KiB, free 5.8 GiB)
+"
+1797319657830,"INFO	2026-12-15T07:27:37,830	28555	org.apache.spark.storage.memory.MemoryStore	[Thread-10]	187	Block broadcast_2_piece0 stored as bytes in memory (estimated size 41.3 KiB, actual size: 41.3 KiB, free 5.8 GiB)
+"
+1797319657832,"INFO	2026-12-15T07:27:37,832	28557	org.apache.spark.SparkContext	[Thread-10]	187	Created broadcast 2 from newAPIHadoopRDD at DataSource.scala:438
+"
+1797319658146,"INFO	2026-12-15T07:27:38,146	28871	org.apache.spark.SparkContext	[Thread-10]	187	Starting job: fromRDD at DynamicFrame.scala:297
+"
+1797319658164,"INFO	2026-12-15T07:27:38,164	28889	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	Got job 0 (fromRDD at DynamicFrame.scala:297) with 1 output partitions
+"
+1797319658165,"INFO	2026-12-15T07:27:38,165	28890	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	Final stage: ResultStage 0 (fromRDD at DynamicFrame.scala:297)
+"
+1797319658165,"INFO	2026-12-15T07:27:38,165	28890	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	Parents of final stage: List()
+"
+1797319658168,"INFO	2026-12-15T07:27:38,168	28893	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	Missing parents: List()
+"
+1797319658176,"INFO	2026-12-15T07:27:38,176	28901	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	Missing parents found for ResultStage 0: List()
+"
+1797319658183,"INFO	2026-12-15T07:27:38,178	28903	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	Submitting ResultStage 0 (MapPartitionsRDD[5] at fromRDD at DynamicFrame.scala:297), which has no missing parents
+"
+1797319658243,"INFO	2026-12-15T07:27:38,242	28967	org.apache.spark.storage.memory.MemoryStore	[dag-scheduler-event-loop]	187	Block broadcast_3 stored as values in memory (estimated size 14.9 KiB, free 5.8 GiB)
+"
+1797319658259,"INFO	2026-12-15T07:27:38,259	28984	org.apache.spark.storage.memory.MemoryStore	[dag-scheduler-event-loop]	187	Block broadcast_3_piece0 stored as bytes in memory (estimated size 7.1 KiB, actual size: 7.1 KiB, free 5.8 GiB)
+"
+1797319658263,"INFO	2026-12-15T07:27:38,263	28988	org.apache.spark.SparkContext	[dag-scheduler-event-loop]	187	Created broadcast 3 from broadcast at DAGScheduler.scala:1800
+"
+1797319658288,"INFO	2026-12-15T07:27:38,288	29013	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	Submitting 1 missing tasks from ResultStage 0 (MapPartitionsRDD[5] at fromRDD at DynamicFrame.scala:297) (first 15 tasks are for partitions Vector(0))
+"
+1797319658293,"INFO	2026-12-15T07:27:38,293	29018	org.apache.spark.scheduler.TaskSchedulerImpl	[dag-scheduler-event-loop]	187	Adding task set 0.0 with 1 tasks resource profile 0
+"
+1797319664425,"INFO	2026-12-15T07:27:44,425	35150	com.amazonaws.services.glue.LogPusher	[pool-6-thread-1]	181	uploading file:///var/log/spark/apps to s3://aws-glue-assets-423672583255-us-east-1/sparkHistoryLogs/
+"
+1797319664718,"INFO	2026-12-15T07:27:44,718	35443	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend$JESAsSchedulerBackendEndpoint	[dispatcher-CoarseGrainedScheduler]	187	Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.39.22.62:38496) with ID 4, ResourceProfileId 0
+"
+1797319664720,"INFO	2026-12-15T07:27:44,720	35445	org.apache.spark.executor.ExecutorLogUrlHandler	[dispatcher-CoarseGrainedScheduler]	187	Fail to renew executor log urls: some of required attributes are missing in app's event log.. Required: Set(CONTAINER_ID) / available: Set(). Falling back to show app's original log urls.
+"
+1797319664722,"INFO	2026-12-15T07:27:44,722	35447	org.apache.spark.scheduler.cluster.glue.ExecutorEventListener	[spark-listener-group-shared]	181	Got executor added event for 4 @ 1797319664721
+"
+1797319664723,"INFO	2026-12-15T07:27:44,723	35448	org.apache.spark.scheduler.cluster.glue.allocator.ExecutorTaskAllocator	[spark-listener-group-shared]	181	connected executor 4
+"
+1797319664820,"INFO	2026-12-15T07:27:44,819	35544	org.apache.spark.storage.BlockManagerMasterEndpoint	[dispatcher-BlockManagerMaster]	187	Registering block manager 172.39.22.62:44547 with 5.8 GiB RAM, BlockManagerId(4, 172.39.22.62, 44547, None)
+"
+1797319665232,"INFO	2026-12-15T07:27:45,231	35956	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend$JESAsSchedulerBackendEndpoint	[dispatcher-CoarseGrainedScheduler]	187	Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.39.58.140:43138) with ID 9, ResourceProfileId 0
+"
+1797319665233,"INFO	2026-12-15T07:27:45,233	35958	org.apache.spark.scheduler.cluster.glue.ExecutorEventListener	[spark-listener-group-shared]	181	Got executor added event for 9 @ 1797319665232
+"
+1797319665234,"INFO	2026-12-15T07:27:45,233	35958	org.apache.spark.scheduler.cluster.glue.allocator.ExecutorTaskAllocator	[spark-listener-group-shared]	181	connected executor 9
+"
+1797319665314,"INFO	2026-12-15T07:27:45,313	36038	org.apache.spark.storage.BlockManagerMasterEndpoint	[dispatcher-BlockManagerMaster]	187	Registering block manager 172.39.58.140:39657 with 5.8 GiB RAM, BlockManagerId(9, 172.39.58.140, 39657, None)
+"
+1797319665437,"INFO	2026-12-15T07:27:45,436	36161	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend$JESAsSchedulerBackendEndpoint	[dispatcher-CoarseGrainedScheduler]	187	Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.34.192.43:35542) with ID 6, ResourceProfileId 0
+"
+1797319665437,"INFO	2026-12-15T07:27:45,437	36162	org.apache.spark.scheduler.cluster.glue.ExecutorEventListener	[spark-listener-group-shared]	181	Got executor added event for 6 @ 1797319665436
+"
+1797319665438,"INFO	2026-12-15T07:27:45,437	36162	org.apache.spark.scheduler.cluster.glue.allocator.ExecutorTaskAllocator	[spark-listener-group-shared]	181	connected executor 6
+"
+1797319665535,"INFO	2026-12-15T07:27:45,535	36260	org.apache.spark.storage.BlockManagerMasterEndpoint	[dispatcher-BlockManagerMaster]	187	Registering block manager 172.34.192.43:39423 with 5.8 GiB RAM, BlockManagerId(6, 172.34.192.43, 39423, None)
+"
+1797319666356,"INFO	2026-12-15T07:27:46,356	37081	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 0.0 in stage 0.0 (TID 0) (172.39.22.62,executor 4, partition 0, ANY, 10681 bytes) 
+"
+1797319666369,"INFO	2026-12-15T07:27:46,369	37094	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend$JESAsSchedulerBackendEndpoint	[dispatcher-CoarseGrainedScheduler]	187	Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.35.93.148:57082) with ID 1, ResourceProfileId 0
+"
+1797319666370,"INFO	2026-12-15T07:27:46,370	37095	org.apache.spark.scheduler.cluster.glue.ExecutorEventListener	[spark-listener-group-shared]	181	Got executor added event for 1 @ 1797319666369
+"
+1797319666371,"INFO	2026-12-15T07:27:46,370	37095	org.apache.spark.scheduler.cluster.glue.allocator.ExecutorTaskAllocator	[spark-listener-group-shared]	181	connected executor 1
+"
+1797319666471,"INFO	2026-12-15T07:27:46,470	37195	org.apache.spark.storage.BlockManagerMasterEndpoint	[dispatcher-BlockManagerMaster]	187	Registering block manager 172.35.93.148:37753 with 5.8 GiB RAM, BlockManagerId(1, 172.35.93.148, 37753, None)
+"
+1797319667313,"INFO	2026-12-15T07:27:47,312	38037	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend$JESAsSchedulerBackendEndpoint	[dispatcher-CoarseGrainedScheduler]	187	Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.36.73.36:54190) with ID 8, ResourceProfileId 0
+"
+1797319667314,"INFO	2026-12-15T07:27:47,313	38038	org.apache.spark.scheduler.cluster.glue.ExecutorEventListener	[spark-listener-group-shared]	181	Got executor added event for 8 @ 1797319667313
+"
+1797319667314,"INFO	2026-12-15T07:27:47,314	38039	org.apache.spark.scheduler.cluster.glue.allocator.ExecutorTaskAllocator	[spark-listener-group-shared]	181	connected executor 8
+"
+1797319667328,"INFO	2026-12-15T07:27:47,328	38053	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend$JESAsSchedulerBackendEndpoint	[dispatcher-CoarseGrainedScheduler]	187	Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.38.107.34:59818) with ID 3, ResourceProfileId 0
+"
+1797319667329,"INFO	2026-12-15T07:27:47,329	38054	org.apache.spark.scheduler.cluster.glue.ExecutorEventListener	[spark-listener-group-shared]	181	Got executor added event for 3 @ 1797319667328
+"
+1797319667329,"INFO	2026-12-15T07:27:47,329	38054	org.apache.spark.scheduler.cluster.glue.allocator.ExecutorTaskAllocator	[spark-listener-group-shared]	181	connected executor 3
+"
+1797319667488,"INFO	2026-12-15T07:27:47,487	38212	org.apache.spark.storage.BlockManagerMasterEndpoint	[dispatcher-BlockManagerMaster]	187	Registering block manager 172.36.73.36:36967 with 5.8 GiB RAM, BlockManagerId(8, 172.36.73.36, 36967, None)
+"
+1797319667547,"INFO	2026-12-15T07:27:47,547	38272	org.apache.spark.storage.BlockManagerMasterEndpoint	[dispatcher-BlockManagerMaster]	187	Registering block manager 172.38.107.34:33589 with 5.8 GiB RAM, BlockManagerId(3, 172.38.107.34, 33589, None)
+"
+1797319667669,"INFO	2026-12-15T07:27:47,669	38394	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend$JESAsSchedulerBackendEndpoint	[dispatcher-CoarseGrainedScheduler]	187	Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.38.217.131:35686) with ID 2, ResourceProfileId 0
+"
+1797319667671,"INFO	2026-12-15T07:27:47,671	38396	org.apache.spark.scheduler.cluster.glue.ExecutorEventListener	[spark-listener-group-shared]	181	Got executor added event for 2 @ 1797319667670
+"
+1797319667672,"INFO	2026-12-15T07:27:47,671	38396	org.apache.spark.scheduler.cluster.glue.allocator.ExecutorTaskAllocator	[spark-listener-group-shared]	181	connected executor 2
+"
+1797319667674,"INFO	2026-12-15T07:27:47,674	38399	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend$JESAsSchedulerBackendEndpoint	[dispatcher-CoarseGrainedScheduler]	187	Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.38.119.163:48430) with ID 5, ResourceProfileId 0
+"
+1797319667675,"INFO	2026-12-15T07:27:47,675	38400	org.apache.spark.scheduler.cluster.glue.ExecutorEventListener	[spark-listener-group-shared]	181	Got executor added event for 5 @ 1797319667674
+"
+1797319667675,"INFO	2026-12-15T07:27:47,675	38400	org.apache.spark.scheduler.cluster.glue.allocator.ExecutorTaskAllocator	[spark-listener-group-shared]	181	connected executor 5
+"
+1797319667858,"INFO	2026-12-15T07:27:47,857	38582	org.apache.spark.storage.BlockManagerMasterEndpoint	[dispatcher-BlockManagerMaster]	187	Registering block manager 172.38.217.131:40901 with 5.8 GiB RAM, BlockManagerId(2, 172.38.217.131, 40901, None)
+"
+1797319667881,"INFO	2026-12-15T07:27:47,880	38605	org.apache.spark.storage.BlockManagerMasterEndpoint	[dispatcher-BlockManagerMaster]	187	Registering block manager 172.38.119.163:35515 with 5.8 GiB RAM, BlockManagerId(5, 172.38.119.163, 35515, None)
+"
+1797319668323,"INFO	2026-12-15T07:27:48,322	39047	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend$JESAsSchedulerBackendEndpoint	[dispatcher-CoarseGrainedScheduler]	187	Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.36.105.132:56936) with ID 7, ResourceProfileId 0
+"
+1797319668324,"INFO	2026-12-15T07:27:48,323	39048	org.apache.spark.scheduler.cluster.glue.ExecutorEventListener	[spark-listener-group-shared]	181	Got executor added event for 7 @ 1797319668323
+"
+1797319668324,"INFO	2026-12-15T07:27:48,324	39049	org.apache.spark.scheduler.cluster.glue.allocator.ExecutorTaskAllocator	[spark-listener-group-shared]	181	connected executor 7
+"
+1797319668413,"INFO	2026-12-15T07:27:48,413	39138	org.apache.spark.storage.BlockManagerMasterEndpoint	[dispatcher-BlockManagerMaster]	187	Registering block manager 172.36.105.132:39829 with 5.8 GiB RAM, BlockManagerId(7, 172.36.105.132, 39829, None)
+"
+1797319669765,"INFO	2026-12-15T07:27:49,765	40490	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-0]	187	Finished task 0.0 in stage 0.0 (TID 0) in 3435 ms on 172.39.22.62 (executor 4) (1/1)
+"
+1797319669768,"INFO	2026-12-15T07:27:49,767	40492	org.apache.spark.scheduler.TaskSchedulerImpl	[task-result-getter-0]	187	Removed TaskSet 0.0 whose tasks have all completed, from pool 
+"
+1797319669785,"INFO	2026-12-15T07:27:49,784	40509	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	ResultStage 0 (fromRDD at DynamicFrame.scala:297) finished in 11572 ms
+"
+1797319669791,"INFO	2026-12-15T07:27:49,790	40515	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	Job 0 is finished. Cancelling potential speculative or zombie tasks for this job
+"
+1797319669791,"INFO	2026-12-15T07:27:49,791	40516	org.apache.spark.scheduler.TaskSchedulerImpl	[dag-scheduler-event-loop]	187	Canceling stage 0
+"
+1797319669792,"INFO	2026-12-15T07:27:49,792	40517	org.apache.spark.scheduler.TaskSchedulerImpl	[dag-scheduler-event-loop]	187	Killing all running tasks in stage 0: Stage finished
+"
+1797319669796,"INFO	2026-12-15T07:27:49,795	40520	org.apache.spark.scheduler.DAGScheduler	[Thread-10]	187	Job 0 finished: fromRDD at DynamicFrame.scala:297, took 11649.441355 ms
+"
+1797319669912,"INFO	2026-12-15T07:27:49,912	40637	org.apache.spark.sql.internal.SharedState	[Thread-10]	187	spark.sql.warehouse.dir is not set, but hive.metastore.warehouse.dir is set. Setting spark.sql.warehouse.dir to the value of hive.metastore.warehouse.dir.
+"
+1797319669914,"INFO	2026-12-15T07:27:49,914	40639	org.apache.spark.sql.internal.SharedState	[Thread-10]	187	Warehouse path is 'file:/tmp/spark-warehouse'.
+"
+1797319673136,"INFO	2026-12-15T07:27:53,136	43861	org.apache.spark.sql.execution.SQLExecution	[Thread-10]	181	Generating and posting SparkListenerSQLExecutionObfuscatedInfo...
+"
+1797319673147,"INFO	2026-12-15T07:27:53,146	43871	org.apache.spark.sql.execution.SQLExecution	[Thread-10]	187	Posted SparkListenerSQLExecutionObfuscatedInfo in 11 ms
+"
+1797319674057,"INFO	2026-12-15T07:27:54,057	44782	org.apache.spark.sql.catalyst.expressions.codegen.CodeGenerator	[Thread-10]	187	Code generated in 270.302261 ms
+"
+1797319674090,"INFO	2026-12-15T07:27:54,090	44815	org.apache.spark.sql.execution.SQLExecution	[Thread-10]	181	Generating and posting SparkListenerSQLExecutionObfuscatedInfo...
+"
+1797319674091,"INFO	2026-12-15T07:27:54,091	44816	org.apache.spark.sql.execution.SQLExecution	[Thread-10]	187	Posted SparkListenerSQLExecutionObfuscatedInfo in 1 ms
+"
+1797319674152,"INFO	2026-12-15T07:27:54,152	44877	com.amazonaws.services.glue.GlueContext	[Thread-10]	929	Glue secret manager integration: secretId is not provided.
+"
+1797319674251,"INFO	2026-12-15T07:27:54,250	44975	com.amazonaws.services.glue.GlueContext	[Thread-10]	1184	The DataSink in action for the given format/connectionType (s3) is com.amazonaws.services.glue.sinks.HadoopDataSink
+"
+1797319674340,"INFO	2026-12-15T07:27:54,340	45065	com.amazonaws.services.glue.writers.AvroWriterUtil.AvroRecordBuilderUtil$	[Thread-10]	246	Creating default Avro record builder for version 1.7.
+"
+1797319674418,"INFO	2026-12-15T07:27:54,418	45143	org.apache.spark.storage.memory.MemoryStore	[Thread-10]	187	Block broadcast_4 stored as values in memory (estimated size 24.0 B, free 5.8 GiB)
+"
+1797319674435,"INFO	2026-12-15T07:27:54,434	45159	org.apache.spark.storage.memory.MemoryStore	[Thread-10]	187	Block broadcast_4_piece0 stored as bytes in memory (estimated size 89.0 B, actual size: 89.0 B, free 5.8 GiB)
+"
+1797319674437,"INFO	2026-12-15T07:27:54,436	45161	org.apache.spark.SparkContext	[Thread-10]	187	Created broadcast 4 from broadcast at HadoopDataSink.scala:210
+"
+1797319674442,"INFO	2026-12-15T07:27:54,442	45167	org.apache.spark.storage.memory.MemoryStore	[Thread-10]	187	Block broadcast_5 stored as values in memory (estimated size 88.0 B, free 5.8 GiB)
+"
+1797319674447,"INFO	2026-12-15T07:27:54,447	45172	org.apache.spark.storage.memory.MemoryStore	[Thread-10]	187	Block broadcast_5_piece0 stored as bytes in memory (estimated size 315.0 B, actual size: 315.0 B, free 5.8 GiB)
+"
+1797319674450,"INFO	2026-12-15T07:27:54,450	45175	org.apache.spark.SparkContext	[Thread-10]	187	Created broadcast 5 from broadcast at HadoopDataSink.scala:216
+"
+1797319674522,"INFO	2026-12-15T07:27:54,522	45247	org.apache.spark.SparkContext	[Thread-10]	187	Starting job: runJob at HadoopWriters.scala:129
+"
+1797319674524,"INFO	2026-12-15T07:27:54,523	45248	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	Got job 1 (runJob at HadoopWriters.scala:129) with 1 output partitions
+"
+1797319674524,"INFO	2026-12-15T07:27:54,524	45249	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	Final stage: ResultStage 1 (runJob at HadoopWriters.scala:129)
+INFO	2026-12-15T07:27:54,524	45249	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	Parents of final stage: List()
+"
+1797319674525,"INFO	2026-12-15T07:27:54,524	45249	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	Missing parents: List()
+"
+1797319674525,"INFO	2026-12-15T07:27:54,525	45250	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	Missing parents found for ResultStage 1: List()
+"
+1797319674525,"INFO	2026-12-15T07:27:54,525	45250	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	Submitting ResultStage 1 (MapPartitionsRDD[14] at filter at DynamicFrame.scala:165), which has no missing parents
+"
+1797319674563,"INFO	2026-12-15T07:27:54,563	45288	org.apache.spark.storage.memory.MemoryStore	[dag-scheduler-event-loop]	187	Block broadcast_6 stored as values in memory (estimated size 195.1 KiB, free 5.8 GiB)
+"
+1797319674567,"INFO	2026-12-15T07:27:54,567	45292	org.apache.spark.storage.memory.MemoryStore	[dag-scheduler-event-loop]	187	Block broadcast_6_piece0 stored as bytes in memory (estimated size 71.1 KiB, actual size: 71.1 KiB, free 5.8 GiB)
+"
+1797319674569,"INFO	2026-12-15T07:27:54,569	45294	org.apache.spark.SparkContext	[dag-scheduler-event-loop]	187	Created broadcast 6 from broadcast at DAGScheduler.scala:1800
+"
+1797319674570,"INFO	2026-12-15T07:27:54,570	45295	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	Submitting 1 missing tasks from ResultStage 1 (MapPartitionsRDD[14] at filter at DynamicFrame.scala:165) (first 15 tasks are for partitions Vector(0))
+"
+1797319674571,"INFO	2026-12-15T07:27:54,571	45296	org.apache.spark.scheduler.TaskSchedulerImpl	[dag-scheduler-event-loop]	187	Adding task set 1.0 with 1 tasks resource profile 0
+"
+1797319674573,"INFO	2026-12-15T07:27:54,573	45298	org.apache.spark.scheduler.TaskSetManager	[dispatcher-CoarseGrainedScheduler]	187	Starting task 0.0 in stage 1.0 (TID 1) (172.39.58.140,executor 9, partition 0, ANY, 10681 bytes) 
+"
+1797319681655,"INFO	2026-12-15T07:28:01,655	52380	org.apache.spark.scheduler.TaskSetManager	[task-result-getter-1]	187	Finished task 0.0 in stage 1.0 (TID 1) in 7081 ms on 172.39.58.140 (executor 9) (1/1)
+"
+1797319681656,"INFO	2026-12-15T07:28:01,656	52381	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	ResultStage 1 (runJob at HadoopWriters.scala:129) finished in 7129 ms
+"
+1797319681657,"INFO	2026-12-15T07:28:01,656	52381	org.apache.spark.scheduler.DAGScheduler	[dag-scheduler-event-loop]	187	Job 1 is finished. Cancelling potential speculative or zombie tasks for this job
+"
+1797319681657,"INFO	2026-12-15T07:28:01,657	52382	org.apache.spark.scheduler.TaskSchedulerImpl	[task-result-getter-1]	187	Removed TaskSet 1.0 whose tasks have all completed, from pool 
+"
+1797319681657,"INFO	2026-12-15T07:28:01,657	52382	org.apache.spark.scheduler.TaskSchedulerImpl	[dag-scheduler-event-loop]	187	Canceling stage 1
+"
+1797319681657,"INFO	2026-12-15T07:28:01,657	52382	org.apache.spark.scheduler.TaskSchedulerImpl	[dag-scheduler-event-loop]	187	Killing all running tasks in stage 1: Stage finished
+"
+1797319681658,"INFO	2026-12-15T07:28:01,658	52383	org.apache.spark.scheduler.DAGScheduler	[Thread-10]	187	Job 1 finished: runJob at HadoopWriters.scala:129, took 7135.439643 ms
+"
+1797319681660,"INFO	2026-12-15T07:28:01,659	52384	com.amazonaws.services.glue.sinks.HadoopDataSink	[Thread-10]	268	enableUpdateCatalog = true
+"
+1797319681660,"INFO	2026-12-15T07:28:01,660	52385	com.amazonaws.services.glue.sinks.HadoopDataSink	[Thread-10]	269	partitionKeys is empty - true
+"
+1797319681661,"INFO	2026-12-15T07:28:01,660	52385	com.amazonaws.services.glue.sinks.HadoopDataSink	[Thread-10]	270	nameSpace: d609_db, table: customer_trusted
+"
+1797319681748,"INFO	2026-12-15T07:28:01,747	52472	com.amazonaws.services.glue.sinks.HadoopDataSink	[Thread-10]	367	Successfully get Table customer_trusted in database d609_db with catalogId of 
+"
+1797319682106,"INFO	2026-12-15T07:28:02,106	52831	com.amazonaws.services.glue.ProcessLauncher	[main]	181	postprocessing
+"
+1797319682107,"INFO	2026-12-15T07:28:02,106	52831	com.amazonaws.services.glue.ProcessLauncher	[main]	662	Enhance failure reason and emit cloudwatch error metrics.
+"
+1797319682123,"INFO	2026-12-15T07:28:02,123	52848	com.amazonaws.services.glue.CloudWatchMetricsEmitter	[main]	34	Emit job error metrics
+"
+1797319682164,"INFO	2026-12-15T07:28:02,163	52888	com.amazonaws.services.glue.LogPusher	[main]	181	stopping
+"
+1797319682173,"INFO	2026-12-15T07:28:02,172	52897	org.apache.spark.SparkContext	[shutdown-hook-0]	181	Invoking stop() from shutdown hook
+"
+1797319682173,"INFO	2026-12-15T07:28:02,173	52898	org.apache.spark.SparkContext	[shutdown-hook-0]	187	SparkContext is stopping with exitCode 0 from run at Executors.java:539.
+"
+1797319682177,"INFO	2026-12-15T07:28:02,177	52902	com.amazonaws.services.glueexceptionanalysis.EventLogFileWriter	[spark-listener-group-shared]	70	Logs, events processed and insights are written to file /tmp/glue-exception-analysis-logs/spark-application-1797319648118
+"
+1797319682186,"INFO	2026-12-15T07:28:02,185	52910	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend	[shutdown-hook-0]	181	Stopping JES Scheduler Backend.
+"
+1797319682187,"INFO	2026-12-15T07:28:02,187	52912	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend	[shutdown-hook-0]	181	Shutting down all executors
+"
+1797319682188,"INFO	2026-12-15T07:28:02,188	52913	org.apache.spark.scheduler.cluster.glue.JESSchedulerBackend$JESAsSchedulerBackendEndpoint	[dispatcher-CoarseGrainedScheduler]	181	Asking each executor to shut down
+"
+1797319682231,"INFO	2026-12-15T07:28:02,215	52940	org.apache.spark.MapOutputTrackerMasterEndpoint	[dispatcher-event-loop-3]	181	MapOutputTrackerMasterEndpoint stopped!
+"
+1797319682231,"INFO	2026-12-15T07:28:02,231	52956	org.apache.spark.storage.memory.MemoryStore	[shutdown-hook-0]	181	MemoryStore cleared
+"
+1797319682232,"INFO	2026-12-15T07:28:02,231	52956	org.apache.spark.storage.BlockManager	[shutdown-hook-0]	181	BlockManager stopped
+"
+1797319682235,"INFO	2026-12-15T07:28:02,235	52960	org.apache.spark.storage.BlockManagerMaster	[shutdown-hook-0]	181	BlockManagerMaster stopped
+"
+1797319682338,"INFO	2026-12-15T07:28:02,337	53062	org.apache.spark.scheduler.OutputCommitCoordinator$OutputCommitCoordinatorEndpoint	[dispatcher-event-loop-2]	181	OutputCommitCoordinator stopped!
+"
+1797319682503,"INFO	2026-12-15T07:28:02,502	53227	org.apache.spark.SparkContext	[shutdown-hook-0]	187	Successfully stopped SparkContext (Uptime: 36641 ms)
+"
+1797319682504,"INFO	2026-12-15T07:28:02,504	53229	com.amazonaws.services.glue.LogPusher	[shutdown-hook-0]	181	uploading file:///var/log/spark/apps to s3://aws-glue-assets-423672583255-us-east-1/sparkHistoryLogs/
+"
